@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Aman Kumar 👋
 
 💻 B.Tech Information Technology Student
 
@@ -31,6 +31,6 @@ Git • GitHub • Docker • VS Code
 🔹 Enterprise RAG Assistant
 🔹 AI Freelancer Matchmaking Platform
 🔹 Emotion-Based Music Recommendation System
-🔹 Restaurant Management Website
+🔹 Jarvis - Desktop AI Assistant
 
 📫 Let's connect and build something impactful.

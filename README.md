@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm [Your Name] 👋
 
-<!--
-**AmanKumarIT/AmanKumarIT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 B.Tech Information Technology Student
 
-Here are some ideas to get you started:
+🚀 AI & Full-Stack Developer passionate about building intelligent software that solves real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Working On
+- 🤖 Enterprise RAG Systems
+- 🧠 AI Agents & LLM Applications
+- 🌐 Full-Stack Web Applications
+- ⚡ Backend Systems & APIs
+
+### Tech Stack
+
+AI/ML:
+Python • LangChain • Hugging Face • OpenAI • Vector Databases • RAG
+
+Backend:
+Node.js • Express.js • FastAPI • Django
+
+Frontend:
+React.js • Next.js • JavaScript • HTML • CSS
+
+Database:
+MongoDB • PostgreSQL • Supabase
+
+Tools:
+Git • GitHub • Docker • VS Code
+
+### Featured Projects
+🔹 Enterprise RAG Assistant
+🔹 AI Freelancer Matchmaking Platform
+🔹 Emotion-Based Music Recommendation System
+🔹 Restaurant Management Website
+
+📫 Let's connect and build something impactful.

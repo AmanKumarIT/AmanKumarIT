@@ -1,36 +1,33 @@
-# Hi, I'm Aman Kumar 👋
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=amankumarit&theme=github-dark&mode=light" /><img src="https://www.gitskins.com/api/section/hero?username=amankumarit&theme=github-dark" alt="Aman Kumar profile hero" /></picture>
+</p>
 
-💻 B.Tech Information Technology Student
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=amankumarit&theme=github-dark&mode=light" /><img src="https://www.gitskins.com/api/section/about?username=amankumarit&theme=github-dark" alt="About Aman Kumar" /></picture>
+</p>
 
-🚀 AI & Full-Stack Developer passionate about building intelligent software that solves real-world problems.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=amankumarit&theme=github-dark&mode=light" /><img src="https://www.gitskins.com/api/section/stack?username=amankumarit&theme=github-dark" alt="Language stack" /></picture>
+</p>
 
-### Currently Working On
-- 🤖 Enterprise RAG Systems
-- 🧠 AI Agents & LLM Applications
-- 🌐 Full-Stack Web Applications
-- ⚡ Backend Systems & APIs
+## 📊 GitHub Stats
 
-### Tech Stack
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=amankumarit&theme=github-dark&mode=light" /><img src="https://www.gitskins.com/api/section/stats?username=amankumarit&theme=github-dark" alt="GitHub Stats" /></picture>
+</p>
 
-AI/ML:
-Python • LangChain • Hugging Face • OpenAI • Vector Databases • RAG
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=amankumarit&theme=github-dark&mode=light" /><img src="https://www.gitskins.com/api/section/projects?username=amankumarit&theme=github-dark" alt="amankumarit featured projects" /></picture>
+</p>
 
-Backend:
-Node.js • Express.js • FastAPI • Django
+## 🤝 Connect With Me
 
-Frontend:
-React.js • Next.js • JavaScript • HTML • CSS
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=amankumarit&theme=github-dark&website=https%3A%2F%2Faman7.netlify.app&mode=light" /><img src="https://www.gitskins.com/api/section/social?username=amankumarit&theme=github-dark&website=https%3A%2F%2Faman7.netlify.app" alt="amankumarit social links" /></picture>
+</p>
 
-Database:
-MongoDB • PostgreSQL • Supabase
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amankumarit) [![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aman7.netlify.app)
 
-Tools:
-Git • GitHub • Docker • VS Code
+---
 
-### Featured Projects
-🔹 Enterprise RAG Assistant
-🔹 AI Freelancer Matchmaking Platform
-🔹 Emotion-Based Music Recommendation System
-🔹 Jarvis - Desktop AI Assistant
-
-📫 Let's connect and build something impactful.
+<p align="center">Profile README generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></p>
